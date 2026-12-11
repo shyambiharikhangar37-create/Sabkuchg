@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सबकुछ</string>
+    <string name="brand_logo_desc">सबकुछ लोगो</string>
+    <string name="top_ad_placeholder">विज्ञापन • सबकुछ प्रायोजित बैनर (320×50)</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_search">खोजें</string>
+    <string name="nav_saved">सेव</string>
+    <string name="nav_upload">अपलोड</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+
+    <!-- Categories -->
+    <string name="cat_all">सभी</string>
+    <string name="cat_song">लोकगीत</string>
+    <string name="cat_drama">नाटक</string>
+    <string name="cat_comedy">हास्य</string>
+    <string name="cat_story">कहानी</string>
+    <string name="cat_culture">संस्कृति</string>
+
+    <!-- Video Feed & Actions -->
+    <string name="empty_videos">कोई वीडियो उपलब्ध नहीं है।</string>
+    <string name="ad_label">विज्ञापन</string>
+    <string name="ad_infeed_title">📢 In-Feed विज्ञापन</string>
+    <string name="ad_infeed_subtitle">(AdMob Native / Banner Ad Slot)</string>
+    <string name="action_share">शेयर</string>
+    <string name="action_save">सेव</string>
+    <string name="action_report">रिपोर्ट</string>
+    <string name="action_play_desc">चलाएं</string>
+    <string name="action_fullscreen_desc">फुल स्क्रीन</string>
+    <string name="action_close_fullscreen_desc">फुल स्क्रीन बंद करें</string>
+    <string name="comments_header_format">💭 टिप्पणियाँ (%d)</string>
+    <string name="comment_hint">अपनी राय लिखें…</string>
+    <string name="comment_send">भेजें</string>
+    <string name="comment_delete_desc">टिप्पणी हटाएं</string>
+    <string name="unknown_title">अज्ञात शीर्षक</string>
+    <string name="no_description">विवरण उपलब्ध नहीं</string>
+    <string name="user_added_desc">उपयोगकर्ता द्वारा जोड़ा गया</string>
+
+    <!-- Search -->
+    <string name="search_title">🔍 वीडियो खोजें</string>
+    <string name="search_hint">वीडियो का नाम लिखें…</string>
+    <string name="search_button">खोजें</string>
+    <string name="search_prompt">कृपया खोजने के लिए कुछ लिखें।</string>
+    <string name="search_no_results">कोई परिणाम नहीं मिला।</string>
+    <string name="search_watch">▶️ देखें</string>
+
+    <!-- Saved -->
+    <string name="saved_title">💾 सेव किए गए वीडियो</string>
+
+    <!-- Upload -->
+    <string name="upload_title">➕ वीडियो जोड़ें</string>
+    <string name="upload_subtitle">अपना वीडियो YouTube लिंक के साथ यहाँ साझा करें।</string>
+    <string name="upload_title_hint">वीडियो का शीर्षक</string>
+    <string name="upload_youtube_hint">YouTube लिंक या ID (जैसे: dQw4w9WgXcQ)</string>
+    <string name="upload_submit">सबमिट करें</string>
+    <string name="ratio_landscape">16:9 (लैंडस्केप / सामान्य वीडियो)</string>
+    <string name="ratio_portrait">9:16 (पोर्ट्रेट / YouTube Shorts)</string>
+
+    <!-- Profile & Creator Rewards -->
+    <string name="default_guest_name">अतिथि</string>
+    <string name="default_user_name">उपयोगकर्ता</string>
+    <string name="profile_subtitle">इस समुदाय के सदस्य</string>
+    <string name="btn_login">लॉगिन करें (वैकल्पिक)</string>
+    <string name="btn_logout">लॉगआउट करें</string>
+    <string name="rewards_title">🏆 क्रिएटर रिवॉर्ड्स</string>
+    <string name="founding_badge_format">FOUNDING CREATOR #%1$d/50</string>
+    <string name="label_followers">👥 फॉलोअर्स</string>
+    <string name="label_views">👁️ व्यूज़</string>
+    <string name="label_watchtime">⏱️ वॉच टाइम (घंटे)</string>
+    <string name="trust_guarantee_prefix">🔒 भरोसा गारंटी:</string>
+    <string name="trust_guarantee_body"> मानदंड पूरे होने पर 30-45 दिनों में रिवॉर्ड आपके घर पहुँचेगा। हमारी टीम व्यक्तिगत रूप से सत्यापन करती है।</string>
+    <string name="claim_btn_locked">🔒 रिवॉर्ड क्लेम करें (मानदंड पूरे करें)</string>
+    <string name="claim_btn_ready">🎁 रिवॉर्ड क्लेम करें</string>
+    <string name="claim_btn_processing">⏳ रिवॉर्ड जल्द आएगा</string>
+    <string name="claim_btn_dispatched">✅ रिवॉर्ड प्राप्त हो चुका है</string>
+    <string name="status_default_not_eligible">⏳ मानदंड पूरे करें और मोनेटाइजेशन अनलॉक करें</string>
+
+    <!-- Settings -->
+    <string name="settings_title">⚙️ सेटिंग्स</string>
+    <string name="settings_name_label">आपका नाम</string>
+    <string name="settings_name_hint">नाम दर्ज करें</string>
+    <string name="settings_address_label">पता (रिवॉर्ड के लिए)</string>
+    <string name="settings_address_hint">पूरा पता, शहर, पिन कोड</string>
+    <string name="btn_save_profile">प्रोफ़ाइल सहेजें</string>
+    <string name="btn_clear_data">सभी डेटा साफ़ करें</string>
+
+    <!-- Share Modal -->
+    <string name="share_modal_title">📤 शेयर करें</string>
+    <string name="share_whatsapp">WhatsApp</string>
+    <string name="share_facebook">Facebook</string>
+    <string name="share_twitter">Twitter</string>
+    <string name="share_telegram">Telegram</string>
+    <string name="share_copy">Copy Link</string>
+    <string name="share_more">और</string>
+    <string name="btn_close">बंद करें</string>
+
+    <!-- Toasts & Dialogs -->
+    <string name="toast_loading_videos">🔄 वीडियो लोड हो रहे हैं…</string>
+    <string name="toast_load_error_local">⚠️ वीडियो लोड करने में त्रुटि, लोकल वीडियो दिखाए जा रहे हैं</string>
+    <string name="toast_liked">❤️ पसंद किया!</string>
+    <string name="toast_saved">💾 वीडियो सेव कर लिया गया!</string>
+    <string name="toast_unsaved">🗑️ सेव सूची से हटा दिया गया</string>
+    <string name="toast_comment_added">✅ टिप्पणी जोड़ी गई!</string>
+    <string name="toast_comment_deleted">🗑️ टिप्पणी हटाई गई</string>
+    <string name="toast_link_copied">🔗 लिंक कॉपी हो गया!</string>
+    <string name="toast_share_unavailable">⚠️ शेयर उपलब्ध नहीं</string>
+    <string name="toast_upload_missing">⚠️ कृपया शीर्षक और YouTube ID दोनों भरें!</string>
+    <string name="toast_upload_success">✅ वीडियो सफलतापूर्वक जोड़ा गया और सेव हो गया!</string>
+    <string name="toast_report_saved">🚩 वीडियो की रिपोर्ट दर्ज कर दी गई है। धन्यवाद!</string>
+    <string name="toast_report_empty">⚠️ रिपोर्ट का कारण लिखना आवश्यक है।</string>
+    <string name="toast_logout_success">लॉगआउट सफल! आप अब अतिथि मोड में हैं।</string>
+    <string name="toast_login_success">लॉगिन सफल!</string>
+    <string name="toast_address_required">⚠️ पहले प्रोफ़ाइल में अपना पता भरें!</string>
+    <string name="toast_reward_claimed">🎉 रिवॉर्ड क्लेम किया गया! जल्द ही आपके घर पहुंचेगा।</string>
+    <string name="toast_profile_updated">✅ प्रोफ़ाइल अपडेट हो गई!</string>
+    <string name="toast_name_empty">⚠️ नाम खाली नहीं हो सकता!</string>
+    <string name="toast_data_cleared">🗑️ सभी डेटा साफ़ कर दिया गया!</string>
+    <string name="toast_back_exit_warning">🔙 ऐप बंद करने के लिए फिर से बैक बटन दबाएं</string>
+    <string name="toast_goodbye">👋 अलविदा! ऐप बंद हो रहा है…</string>
+</resources>

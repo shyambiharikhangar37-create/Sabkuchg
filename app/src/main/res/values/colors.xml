@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F1410</color>
+    <color name="surface_dark">#1A241A</color>
+    <color name="surface_border">#2A3A2A</color>
+    <color name="surface_hover">#3A4A3A</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="text_desc">#DDDDDD</color>
+    <color name="text_disabled">#666666</color>
+
+    <color name="brand_green">#2E7D32</color>
+    <color name="brand_green_light">#4CAF50</color>
+    <color name="brand_red">#C62828</color>
+    <color name="brand_red_light">#F44336</color>
+    <color name="brand_gold">#F9A825</color>
+    <color name="brand_yellow">#FFEB3B</color>
+    <color name="like_pink">#FF4757</color>
+    <color name="avatar_blue">#1976D2</color>
+
+    <color name="ad_bg">#66000000</color>
+    <color name="ad_border">#99F9A825</color>
+    <color name="ad_label_bg">#26F9A825</color>
+    <color name="ad_content_bg">#33000000</color>
+
+    <color name="status_not_eligible_bg">#269E9E9E</color>
+    <color name="status_not_eligible_border">#4D9E9E9E</color>
+    <color name="status_not_eligible_text">#9E9E9E</color>
+
+    <color name="status_processing_bg">#26F9A825</color>
+    <color name="status_processing_border">#66F9A825</color>
+
+    <color name="status_dispatched_bg">#262E7D32</color>
+    <color name="status_dispatched_border">#664CAF50</color>
+
+    <color name="trust_bg">#1A2E7D32</color>
+    <color name="trust_border">#4D2E7D32</color>
+</resources>

@@ -1,11 +1,11 @@
-<div align="center">
+# सबकुछ (Sabkuch) — Android App (Java + XML)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+सबकुछ एक हिंदी वीडियो और सामुदायिक Android ऐप है, जिसे **Java** और **XML Layouts (ViewBinding + Material 3)** में बनाया गया है।
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## मुख्य विशेषताएँ
+- **होम फीड**: Google Sheets CSV से लाइव वीडियो लोडिंग, श्रेणियाँ (`सभी`, `लोकगीत`, `नाटक`, `हास्य`, `कहानी`, `संस्कृति`), 16:9 लैंडस्केप और 9:16 पोर्ट्रेट (Shorts) वीडियो कार्ड, स्क्रॉल-आधारित ऑटो-प्ले, फुल-स्क्रीन व्यू और इन-फीड विज्ञापन स्लॉट।
+- **वीडियो इंटरैक्शन**: लाइक, सेव, टिप्पणियाँ (जोड़ें/हटाएं), 6-प्लेटफ़ॉर्म शेयर मोडल (WhatsApp, Facebook, Twitter, Telegram, Copy Link, System Share) और वीडियो रिपोर्टिंग।
+- **खोजें (Search)**: शीर्षक, विवरण और श्रेणी के आधार पर तुरंत वीडियो खोज और सीधे वीडियो पर जंप।
+- **सेव (Saved)**: सेव किए गए वीडियो की सूची और लोकल स्टोरेज (`SharedPreferences`)।
+- **अपलोड (Add Video)**: YouTube लिंक या ID, श्रेणी और आस्पेक्ट रेशियो (`16:9` या `9:16`) के साथ नए वीडियो जोड़ना।
+- **प्रोफ़ाइल और क्रिएटर रिवॉर्ड्स**: वैकल्पिक लॉगिन, फॉलोअर्स/व्यूज़/वॉच टाइम प्रोग्रेस डैशबोर्ड, Founding Creator बैज, रिवॉर्ड क्लेम फ्लो और सेटिंग्स।
